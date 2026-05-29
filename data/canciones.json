@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "titulo": "Luna Roja",
+        "artista": "Nova Beat",
+        "album": "Noches Urbanas",
+        "duracion": "3:40"
+    },
+    {
+        "id": 2,
+        "titulo": "Camino al Sol",
+        "artista": "Mar Abierto",
+        "album": "Amanecer",
+        "duracion": "4:02"
+    },
+    {
+        "id": 3,
+        "titulo": "Vuelve a Empezar",
+        "artista": "Codigo Vivo",
+        "album": "Nueva Ruta",
+        "duracion": "3:18"
+    },
+    {
+        "id": 4,
+        "titulo": "Modo Avion",
+        "artista": "Ritmo Local",
+        "album": "Ciudad Digital",
+        "duracion": "2:56"
+    },
+    {
+        "id": 5,
+        "titulo": "Ultima Conexion",
+        "artista": "Linea 8",
+        "album": "Bitacora",
+        "duracion": "3:51"
+    },
+    {
+        "id": 6,
+        "titulo": "Entre Notas",
+        "artista": "Aura Sur",
+        "album": "Frecuencias",
+        "duracion": "4:10"
+    },
+    {
+        "id": 7,
+        "titulo": "Pantalla Azul",
+        "artista": "Byte Sound",
+        "album": "Errores Bonitos",
+        "duracion": "3:25"
+    },
+    {
+        "id": 8,
+        "titulo": "Dias de Codigo",
+        "artista": "Compilados",
+        "album": "Segundo Semestre",
+        "duracion": "4:20"
+    }
+]
+
